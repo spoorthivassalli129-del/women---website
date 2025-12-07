@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Women Safety App</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>WE ARE HERE TO PROTECT YOU</h1>
+<h2>Your Safety is Our Priority</h2>
+
+<div id="menu" class="menu-grid">
+  <div class="menu-item" id="clickHereBtn">
+    <img src="https://img.icons8.com/color/96/sos.png"/>
+    <span>Emergency Alert</span>
+  </div>
+  <div class="menu-item" id="cameraCaptureBtn">
+    <img src="https://img.icons8.com/color/96/camera.png"/>
+    <span>Camera Capture</span>
+  </div>
+  <div class="menu-item" id="volunteerDashboardBtn">
+    <img src="https://img.icons8.com/color/96/user-group-man-man.png"/>
+    <span>Volunteer Dashboard</span>
+  </div>
+  <div class="menu-item" id="saveInfoBtn">
+    <img src="https://img.icons8.com/color/96/save.png"/>
+    <span>Saved Records</span>
+  </div>
+  <div class="menu-item" id="feedbackBtn">
+    <img src="https://img.icons8.com/color/96/feedback.png"/>
+    <span>Feedback</span>
+  </div>
+</div>
+
+<!-- Map only on front page -->
+<div id="map"></div>
+
+<!-- Click Here Section -->
+<section id="clickOptionArea">
+  <h2>Emergency Alert System</h2>
+  <button class="optionBtn" id="tapHereBtn">TAP HERE</button>
+  <div id="clickOptions" style="display:none; text-align:center;">
+    <button class="circleOption">Going Alone</button>
+    <button class="circleOption">Uncomfortable / Insecure</button>
+    <button class="circleOption">Someone Following</button>
+  </div>
+  <div id="countdownArea" style="display:none; text-align:center;">
+    <p>Countdown: <span id="countdown">10</span> seconds</p>
+    <button class="optionBtn" id="safeBtn">I am Safe</button>
+    <button class="optionBtn" id="sendNowBtn">Send Now</button>
+  </div>
+  <video id="videoPreview" autoplay muted style="display:none;"></video>
+  
+  <!-- Messages only in Click Here section -->
+  <div id="messagesDiv"></div>
+  
+  <button class="backBtn" id="backFromClick">Back to Home</button>
+</section>
+
+<!-- Camera Capture Section -->
+<section id="cameraArea">
+  <h2>Camera Captures</h2>
+  <div id="cameraList"></div>
+  <button class="backBtn" id="backFromCamera">Back to Home</button>
+</section>
+
+<!-- Volunteer Dashboard Section -->
+<section id="volunteerArea">
+  <h2>Volunteer Registration</h2>
+  <input type="text" id="volName" placeholder="Enter Full Name">
+  <input type="email" id="volEmail" placeholder="Enter Email Address">
+  <input type="text" id="volPhone" placeholder="Enter Phone Number">
+  <input type="text" id="volID" placeholder="Enter ID Card Number">
+  <button class="optionBtn" id="saveVolunteerBtn">Register Volunteer</button>
+  
+  <h2 style="margin-top: 30px;">Registered Volunteers</h2>
+  <div id="volunteerList"></div>
+  <button class="backBtn" id="backFromVolunteer">Back to Home</button>
+</section>
+
+<!-- Saved Info Section (Separate) -->
+<section id="savedInfoArea">
+  <h2>Emergency Records</h2>
+  <div id="savedInfoList"></div>
+  <button class="backBtn" id="backFromSavedInfo">Back to Home</button>
+</section>
+
+<!-- Feedback Section -->
+<section id="feedbackArea">
+  <h2>Your Feedback Matters</h2>
+  <textarea id="feedbackInput" rows="4" placeholder="Share your experience with us..."></textarea>
+  <div class="starRating">
+    <span data-value="1">&#9733;</span>
+    <span data-value="2">&#9733;</span>
+    <span data-value="3">&#9733;</span>
+    <span data-value="4">&#9733;</span>
+    <span data-value="5">&#9733;</span>
+  </div>
+  <button class="optionBtn" id="saveFeedbackBtn">Submit Feedback</button>
+  <button class="backBtn" id="backFromFeedback">Back to Home</button>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
